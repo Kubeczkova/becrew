@@ -51,7 +51,7 @@
     "@neondatabase/serverless": "^1.1.0",
     "drizzle-orm": "^0.45.0",
     "flag-icons": "^7.5.0",
-    "postgres": "^3.4.5",
+    "postgres": "^4.0.0",
     "svelte-i18n": "^4.0.1"
   }
 }
